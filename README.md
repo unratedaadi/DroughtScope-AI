@@ -36,4 +36,5 @@ Each sample is a georeferenced multi-band GeoTIFF and a co-registered integer ma
 Use the same test sites for all methods, report results by region/season/label tier, repeat few-shot support sampling with multiple seeds, and publish mean and spread. Save configuration, commit hash, input manifest and random seed with every run. Never describe confidence as drought probability unless calibrated against suitable independent observations.
 
 See [research/methodology.md](research/methodology.md) and [research/experiments.md](research/experiments.md) before interpreting results.
+Track research deliverables in [research/project_status.md](research/project_status.md). The current 0/6 status reflects the absence of staged imagery, validated labels, and recorded training/evaluation outputs.
 
