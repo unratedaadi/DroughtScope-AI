@@ -16,6 +16,8 @@ Expected band order for the stack: **B2, B3, B4, B8, B11, B12**. B11/B12 at 20 m
 
 The repository includes runnable preprocessing, index calculation, evaluation, a prototype classifier, a small segmentation baseline and an optional Streamlit viewer. Real model training requires locally staged imagery and reference masks. No real stress labels or model results are fabricated here.
 
+Temporal support includes a seasonally matched pixelwise baseline utility and anomaly CLI. For multi-year time series, supply comparable seasonal observations from other dates/years and require a minimum number of valid observations per pixel. Seasonal baselines should exclude the target observation and any held-out evaluation periods to avoid leakage.
+
 ## Project map
 
 - `src/droughtscope/`: CLI, raster IO, indices, metrics, prototype learning, baseline network and data splitting.
